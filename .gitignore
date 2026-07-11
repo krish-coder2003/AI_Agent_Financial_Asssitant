@@ -1,0 +1,102 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+
+# ==========================
+# Jupyter / Colab
+# ==========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# PyCharm
+# ==========================
+.idea/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Python Build
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+
+# ==========================
+# Hugging Face Cache
+# ==========================
+.cache/
+huggingface/
+
+# ==========================
+# Streamlit Cache
+# ==========================
+.streamlit/
+
+# ==========================
+# Test / Coverage
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Local Database (Optional)
+# ==========================
+*.db
+*.sqlite3
+
+# ==========================
+# Model Files (Optional)
+# Uncomment if you don't want to upload models
+# ==========================
+# models/
+# *.bin
+# *.safetensors
+# *.pt
+
+# ==========================
+# Qdrant Local Storage (Optional)
+# Uncomment if using local Qdrant
+# ==========================
+# qdrant_db/
+
+# ==========================
+# Secrets
+# ==========================
+*.pem
+*.key
+*.crt
